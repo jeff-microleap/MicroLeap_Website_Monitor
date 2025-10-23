@@ -1,0 +1,26 @@
+{
+  "name": "microleap_monitor",
+  "version": "1.0.0",
+  "description": "This is project was requested and asignned by Zack.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeff-microleap/MicroLeap_Website_Monitor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jeff-microleap/MicroLeap_Website_Monitor/issues"
+  },
+  "homepage": "https://github.com/jeff-microleap/MicroLeap_Website_Monitor#readme",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "node-cron": "^4.2.1"
+  }
+}
